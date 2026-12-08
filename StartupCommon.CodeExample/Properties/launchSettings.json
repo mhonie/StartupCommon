@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "StartupCommon.CodeExample": {
+      "commandName": "Project",
+      "commandLineArgs": "--environmentVariable environmentName --logMessage this-is-a-test"
+    }
+  }
+}
